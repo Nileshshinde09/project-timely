@@ -16,7 +16,7 @@ const IntroSection = ({ className }: { className?: string }) => {
           for everyone.
         </h1>
         <p className="text-center self-center text-white/80 text-lg max-w-2xl ">
-          Meet Appointy, the ever-scaling scheduler for everyone. Focus on
+          Meet Timely, the ever-scaling scheduler for everyone. Focus on
           meeting, not making meetings. Free for individuals.
         </p>
       </div>

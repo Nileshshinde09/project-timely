@@ -12,7 +12,7 @@ const Workflow = ({ className }: { className?: string }) => {
       className={cn(
         "relative flex shadow-md shadow-black flex-col bg-appWorkflowBG border-[2px] border-zinc-700  min-h-screen rounded-3xl",
         className
-      )}  
+      )}
     >
       <div className="h-fit mt-24 flex justify-center flex-col">
         <h1 className="text-center text-7xl text-appLightWhite">
@@ -101,7 +101,9 @@ const Workflow = ({ className }: { className?: string }) => {
             <div className="text-appBlack w-8 h-8 flex justify-center items-center bg-appWhite rounded-full">
               01
             </div>
-            <h1 className="text-appLightWhite font-mono text-xl mt-4">Create Appointment Types</h1>
+            <h1 className="text-appLightWhite font-mono text-xl mt-4">
+              Create Appointment Types
+            </h1>
             <p className="text-appLightWhite/70 text-sm font-thin mt-4">
               Simplify scheduling with seamless booking tools for efficient
               calendar management.
@@ -118,9 +120,12 @@ const Workflow = ({ className }: { className?: string }) => {
             <div className="text-appBlack w-8 h-8 flex justify-center items-center bg-appWhite rounded-full">
               02
             </div>
-            <h1 className="text-appLightWhite font-mono text-xl mt-4">Share Your Booking Link</h1>
+            <h1 className="text-appLightWhite font-mono text-xl mt-4">
+              Share Your Booking Link
+            </h1>
             <p className="text-appLightWhite/70 text-sm font-thin mt-4">
-            Share your booking link via your website, social media, or directly with clients for easy online booking.
+              Share your booking link via your website, social media, or
+              directly with clients for easy online booking.
             </p>
           </div>
         </div>
@@ -134,8 +139,13 @@ const Workflow = ({ className }: { className?: string }) => {
             <div className="text-appBlack w-8 h-8 flex justify-center items-center bg-appWhite rounded-full">
               03
             </div>
-            <h1 className="text-appLightWhite font-mono text-xl mt-4">Welcome to Appointy! Let's get started.</h1>
-            <p className="text-appLightWhite/70 text-sm font-thin mt-4">Reduce no-shows and stay organized with automatic appointment reminders.</p>
+            <h1 className="text-appLightWhite font-mono text-xl mt-4">
+              Welcome to Timely! Let's get started.
+            </h1>
+            <p className="text-appLightWhite/70 text-sm font-thin mt-4">
+              Reduce no-shows and stay organized with automatic appointment
+              reminders.
+            </p>
           </div>
         </div>
         <div className="absolute bottom-0 right-0 z-50 w-[20rem] h-[14rem] mr-[8rem] mb-[5rem]">
@@ -148,8 +158,13 @@ const Workflow = ({ className }: { className?: string }) => {
             <div className="text-appBlack w-8 h-8 flex justify-center items-center bg-appWhite rounded-full">
               04
             </div>
-            <h1 className="text-appLightWhite font-mono text-xl mt-4">Manage Appointments, Analyze and Payments</h1>
-            <p className="text-appLightWhite/70 text-sm font-thin mt-4">Timely streamlines appointments, centralized scheduling & online payments, all in one go!</p>
+            <h1 className="text-appLightWhite font-mono text-xl mt-4">
+              Manage Appointments, Analyze and Payments
+            </h1>
+            <p className="text-appLightWhite/70 text-sm font-thin mt-4">
+              Timely streamlines appointments, centralized scheduling & online
+              payments, all in one go!
+            </p>
           </div>
         </div>
         {/* End */}
