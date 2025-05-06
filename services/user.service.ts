@@ -14,8 +14,13 @@ export type ExtendedUserData = {
   isOAuth: boolean;
   isAdmin: boolean;
 };
-
-export const getUserData = async (id: string): Promise<ExtendedUserData> => {
+class UserNotFoundError extends Error {
+  constructor() {
+    super("User not found");
+    this.name = "UserNotFoundError";
+  }
+}
+export const getUserData = async (id: string): Promise<ExtendedUserData|null> => {
   const userData = await prisma.user.findUnique({
     where: {
       id: id,
@@ -36,7 +41,7 @@ export const getUserData = async (id: string): Promise<ExtendedUserData> => {
   });
 
   if (!userData) {
-    notFound();
+    return null;
   }
 
   const { password, ...rest } = userData;
